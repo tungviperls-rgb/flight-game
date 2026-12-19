@@ -26,8 +26,10 @@ export function stageShot(name, world) {
   world.reset(false);
   if (name === 'title') {
     s.mode = 'title'; s.theme = 0; s.time = 2.6;
+    // three rings already threaded, so ring 4 hangs at a readable distance
+    // behind the title card instead of filling the frame
     s.dist = 2350; s.x = valleyCentre(2850); s.alt = 205; s.bank = 0.34;
-    s.speed = 124; s.heading = 58; s.score = 0;
+    s.speed = 124; s.heading = 58; s.score = 0; s.rings = 3; s.nextRing = 3;
     return;
   }
   if (name === 'city') {
