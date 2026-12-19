@@ -5,12 +5,21 @@
 # Vale Courier: Ring Run
 
 A complete chase-view flight game in plain canvas 2D — no libraries, no
-assets, no network. You fly a little red mail plane down a river valley:
-patchwork fields, a winding river and road, pine forest, farmhouses, a
-windmill, a town of lit-window blocks, snow-capped ridges on both sides,
-drifting clouds, birds and a hot-air balloon. Thread all **12 golden rings**,
+assets, no network. You fly a little red mail plane down a river valley
+under a low sun: slopes lit warm on the sun side and falling into cool
+shadow, a glinting river with sandy banks and arched stone bridges, a road
+with moving traffic, crop-row fields and hay bales, pine forest, farmhouses,
+a windmill, a town of lit-window blocks with a church spire, water tower and
+striped shop awnings, wind turbines turning on the ridge crests, snow-capped
+peaks, god-rays, birds and a hot-air balloon. The courier herself is shaded
+round her spine with panel lines, spatted landing gear, a three-ghost-blade
+propeller blur, exhaust smoke, wingtip contrails in a hard bank, blinking
+nav lights and a plane-shaped shadow racing over the fields below. Thread
+all **12 golden rings** — each one haloed, breathing, with a light pillar to
+the valley floor and a dotted chevron guide path streaming from your nose —
 mind your fuel, hull and the mountains, then put her down on **runway 09**
-to deliver the parcel.
+(PAPI lights, approach strobes, hangar, tower and windsock) to deliver the
+parcel.
 
 ## How it plays
 
@@ -23,10 +32,13 @@ to deliver the parcel.
 - Dead-centre rings score 300, a clean pass 150, and every ring tops up the
   tank a little. Clipping a ring or scraping terrain costs hull; you have
   three airframes. Landing pays out for fuel and hull remaining.
-- The HUD is a real pilot's spread: compass tape with heading, altitude and
-  airspeed tapes, big ALT / SPD / HDG readouts, score, ring pips, fuel and
-  hull bars, plus a lit instrument cluster — attitude indicator, altimeter
-  and airspeed dials — and a marker with distance to the next ring.
+- The HUD is a real pilot's spread: compass tape with a green heading bug
+  pointing at the next ring, altitude and airspeed tapes, big ALT / SPD / HDG
+  readouts, score, ring pips, fuel and hull bars, a lit instrument cluster —
+  attitude indicator, altimeter and airspeed dials with coloured operating
+  arcs and glass glints — a marker with distance to the next ring, and a
+  moving vale map showing the river, road, town, every ring, runway 09 and
+  your own position.
 - Sound is synthesised live with WebAudio: engine note follows throttle and
   airspeed, wind rises with speed, and rings, misses, scrapes, landing and
   game-over each get their own chime. Nothing is sampled or loaded.
